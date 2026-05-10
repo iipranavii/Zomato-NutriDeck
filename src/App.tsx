@@ -50,7 +50,7 @@ export default function App() {
       <nav className="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-[#F2F4F7]">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="font-fredoka font-bold text-2xl tracking-tight flex items-center gap-2">
-            <img src="/Zomato_Logo.svg.png" alt="Zomato" className="h-5 md:h-6" />
+            <img src="./Zomato_Logo.svg.png" alt="Zomato" className="h-5 md:h-6" />
             <span className="text-[#2B2D33] border-l-2 border-[#F2F4F7] pl-3 ml-1">Nutri<span
                     className="text-[#FF4E4E]">•</span>Deck</span>
           </div>
@@ -254,14 +254,14 @@ export default function App() {
               <p className="text-[#2B2D33]/70 font-medium text-lg max-w-2xl mx-auto">Real meals transformed into collectible cards. Rarity and stats are based on nutritional balance, ensuring every child can play regardless of meal cost.</p>
             </div>
             <div className="rounded-[32px] overflow-hidden shadow-md border border-[#E6E9EF] bg-white">
-              <img src="/nutricards.png" alt="The Nutri-Cards Collection" className="w-full h-auto object-cover" />
+              <img src="./nutricards.png" alt="The Nutri-Cards Collection" className="w-full h-auto object-cover" />
             </div>
           </div>
 
           {/* Flow 1: Card Reveal */}
           <div className="grid md:grid-cols-2 gap-16 items-center mb-32 reveal">
             <div className="order-2 md:order-1 flex justify-center">
-              <img src="/card_reveal.png" alt="Card Reveal Animation" className="max-w-sm w-full h-auto drop-shadow-2xl rounded-[40px] border-4 border-white" />
+              <img src="./card_reveal.png" alt="Card Reveal Animation" className="max-w-sm w-full h-auto drop-shadow-2xl rounded-[40px] border-4 border-white" />
             </div>
             <div className="order-1 md:order-2">
               <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-[#FFB84D] text-white font-fredoka font-bold text-xl mb-8 shadow-sm">1</div>
@@ -294,14 +294,14 @@ export default function App() {
               </div>
             </div>
             <div className="flex justify-center">
-              <img src="/nutri_deck.png" alt="Kids Collection Deck" className="max-w-sm w-full h-auto drop-shadow-2xl rounded-[40px] border-4 border-white" />
+              <img src="./nutri_deck.png" alt="Kids Collection Deck" className="max-w-sm w-full h-auto drop-shadow-2xl rounded-[40px] border-4 border-white" />
             </div>
           </div>
 
           {/* Flow 3: Parent Dashboard */}
           <div className="grid md:grid-cols-2 gap-16 items-center reveal">
             <div className="order-2 md:order-1 flex justify-center">
-              <img src="/parent_dashboard.png" alt="Parent Dashboard" className="max-w-sm w-full h-auto drop-shadow-2xl rounded-[40px] border-4 border-white" />
+              <img src="./parent_dashboard.png" alt="Parent Dashboard" className="max-w-sm w-full h-auto drop-shadow-2xl rounded-[40px] border-4 border-white" />
             </div>
             <div className="order-1 md:order-2">
               <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-[#6C63FF] text-white font-fredoka font-bold text-xl mb-8 shadow-sm">3</div>
@@ -364,7 +364,7 @@ export default function App() {
               </div>
               
               {/* The Actual Image (Will overlay the message once uploaded) */}
-              <img src="/brand_guidelines.png" alt="Nutri-Deck Visual Guidelines" className="w-full h-auto shadow-2xl relative z-10" onError={(e) => (e.currentTarget.style.opacity = '0')} onLoad={(e) => (e.currentTarget.style.opacity = '1')} />
+              <img src="./brand_guidelines.png" alt="Nutri-Deck Visual Guidelines" className="w-full h-auto shadow-2xl relative z-10" onError={(e) => (e.currentTarget.style.opacity = '0')} onLoad={(e) => (e.currentTarget.style.opacity = '1')} />
             </div>
           </div>
         </div>
@@ -374,7 +374,7 @@ export default function App() {
       <section id="kids-mode" className="py-24 px-6 bg-gradient-to-b from-white to-[#F2F4F7]/50 relative border-b border-[#F2F4F7]">
         <div className="max-w-6xl mx-auto reveal grid md:grid-cols-2 gap-16 items-center">
           <div className="order-2 md:order-1 flex justify-center items-center w-full">
-             <img src="/kids_mode.png" alt="Zomato Kids Mode" className="w-full max-w-[420px] h-auto object-contain rounded-[32px] shadow-2xl border border-[#F2F4F7]" />
+             <img src="./kids_mode.png" alt="Zomato Kids Mode" className="w-full max-w-[420px] h-auto object-contain rounded-[32px] shadow-2xl border border-[#F2F4F7]" />
           </div>
           
           <div className="order-1 md:order-2">
