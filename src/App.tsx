@@ -50,7 +50,7 @@ export default function App() {
       <nav className="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-[#F2F4F7]">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="font-fredoka font-bold text-2xl tracking-tight flex items-center gap-2">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Zomato_Logo.svg" alt="Zomato" className="h-5 md:h-6" />
+            <img src="/Zomato_Logo.svg.png" alt="Zomato" className="h-5 md:h-6" />
             <span className="text-[#2B2D33] border-l-2 border-[#F2F4F7] pl-3 ml-1">Nutri<span
                     className="text-[#FF4E4E]">•</span>Deck</span>
           </div>
